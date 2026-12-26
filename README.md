@@ -1,7 +1,8 @@
 # tutti-scala
 
+[![CI](https://github.com/tutti-audio/tutti-scala/actions/workflows/ci.yml/badge.svg)](https://github.com/tutti-audio/tutti-scala/actions/workflows/ci.yml)
 [![license](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](#license)
-[![rust 1.100+](https://img.shields.io/badge/rust-1.100%2B-orange.svg)](https://github.com/tutti-audio/tutti-units/blob/main/Cargo.toml)
+[![rust 1.100+](https://img.shields.io/badge/rust-1.100%2B-orange.svg)](https://github.com/tutti-audio/tutti-scala/blob/main/Cargo.toml)
 
 Use the tuning files of the [Scala](https://www.huygens-fokker.org/scala/) program, to tune an instrument unlike a piano.
 
@@ -13,7 +14,7 @@ Use the tuning files of the [Scala](https://www.huygens-fokker.org/scala/) progr
 
 ```toml
 [dependencies]
-tutti-scala = { git = "https://github.com/tutti-audio/tutti-units" }
+tutti-scala = { git = "https://github.com/tutti-audio/tutti-scala" }
 ```
 
 A scale of a *fifth* and an octave, read from the bytes of a file. A *cent* is a hundredth of the
@@ -39,14 +40,15 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 The formats are described in [Scala scale file format](https://www.huygens-fokker.org/scala/scl_format.html)
 and in the "Mappings" section of the [Scala help](https://www.huygens-fokker.org/scala/help.htm).
 Where those say nothing, a file is refused rather than guessed at. Build the documentation with
-`cargo doc --open -p tutti-scala`.
+`cargo doc --open`.
 
 The crate is `no_std` (with `alloc`) and opens no file. It needs Rust 1.100 or later.
+To work on the crate itself, see [CONTRIBUTING.md](https://github.com/tutti-audio/tutti-scala/blob/main/CONTRIBUTING.md).
 
 ## License
 
-Licensed under either of [Apache License, Version 2.0](LICENSE-APACHE) or
-[MIT license](LICENSE-MIT) at your option.
+Licensed under either of [Apache License, Version 2.0](https://github.com/tutti-audio/tutti-scala/blob/main/LICENSE-APACHE) or
+[MIT license](https://github.com/tutti-audio/tutti-scala/blob/main/LICENSE-MIT) at your option.
 
 Unless you explicitly state otherwise, any contribution intentionally submitted for inclusion
 in this crate by you, as defined in the Apache-2.0 license, shall be dual licensed as above,
